@@ -1,0 +1,6 @@
+{
+  "name": "Atlas Resolve",
+  "description": "Multi-supplier travel inventory entity resolution, package difference detection, quality enrichment, and booking optimization platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
